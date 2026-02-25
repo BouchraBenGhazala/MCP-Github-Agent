@@ -1,0 +1,7 @@
+.env
+demo
+node_modules
+__pycache__
+*.pyc
+package-lock.json
+package.json
